@@ -27,7 +27,7 @@
     "ts-loader": "^10.0.0",
     "typescript": "^7.1.2",
     "webpack": "^5.114.2",
-    "webpack-cli": "^7.3.3"
+    "webpack-cli": "^7.3.4"
   },
   "dependencies": {
     "@octokit/core": "^7.0.8",
